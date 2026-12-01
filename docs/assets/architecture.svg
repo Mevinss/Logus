@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-label="Архитектура Logus: клиенты, Next.js, обработка материалов, RAG, LLM и хранилище">
+  <style>
+    .serif{font-family:Georgia,'Times New Roman',serif}
+    .sans{font-family:-apple-system,'Segoe UI',Inter,Roboto,Arial,sans-serif}
+    .mono{font-family:ui-monospace,'SFMono-Regular',Consolas,monospace}
+    .box{opacity:0;animation:in .6s ease-out forwards}
+    @keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+    .a1{animation-delay:.05s}.a2{animation-delay:.25s}.a3{animation-delay:.45s}.a4{animation-delay:.65s}.a5{animation-delay:.85s}
+    .wire{fill:none;stroke:#d9805a;stroke-width:2;stroke-dasharray:6 7;animation:flow 1.6s linear infinite}
+    .wire.g{stroke:#4f7f6b}
+    @keyframes flow{to{stroke-dashoffset:-26}}
+    .h{font-size:18px;fill:#1c3028}.s{font-size:13px;fill:#4d5a52}.m{font-size:12px;fill:#6b5a4c}.k{font-size:11px;letter-spacing:1.6px;fill:#c46f4b}
+    @media (prefers-reduced-motion: reduce){.box,.wire{animation:none;opacity:1}}
+  </style>
+  <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d9805a"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#4f7f6b"/></marker></defs>
+  <rect width="1200" height="560" rx="22" fill="#f5f2ea"/>
+  <text x="30" y="36" class="sans k">КЛИЕНТЫ</text><text x="290" y="36" class="sans k">ПРИЛОЖЕНИЕ</text><text x="620" y="36" class="sans k">МАТЕРИАЛЫ И ИИ</text><text x="290" y="410" class="sans k">ХРАНЕНИЕ</text>
+
+  <!-- wires -->
+  <path class="wire" d="M232 105 H286" marker-end="url(#ar)"/>
+  <path class="wire" d="M232 225 H286" marker-end="url(#ar)"/>
+  <path class="wire" d="M232 345 H286" marker-end="url(#ar)"/>
+  <path class="wire" d="M542 105 H616" marker-end="url(#ar)"/>
+  <path class="wire" d="M542 225 H616" marker-end="url(#ar)"/>
+  <path class="wire" d="M745 152 V166" marker-end="url(#ar)"/>
+  <path class="wire" d="M872 225 H916" marker-end="url(#ar)"/>
+  <path class="wire g" d="M415 382 V424" marker-end="url(#ag)"/>
+  <path class="wire g" d="M542 480 H616" marker-end="url(#ag)"/>
+  <path class="wire g" d="M745 272 V330 H480 V424" marker-end="url(#ag)"/>
+
+  <g transform="translate(30 60)"><g class="box a1">
+    <rect width="200" height="90" rx="14" fill="#fffdf7" stroke="#e3dccb"/>
+    <text x="18" y="34" class="serif h">Учитель</text><text x="18" y="58" class="sans s">браузер компьютера</text><text x="18" y="76" class="sans s">готовит урок, проверяет</text></g></g>
+  <g transform="translate(30 180)"><g class="box a1">
+    <rect width="200" height="90" rx="14" fill="#fffdf7" stroke="#e3dccb"/>
+    <text x="18" y="34" class="serif h">Ученик</text><text x="18" y="58" class="sans s">телефон, личная ссылка</text><text x="18" y="76" class="sans s">или QR-карточка</text></g></g>
+  <g transform="translate(30 300)"><g class="box a1">
+    <rect width="200" height="90" rx="14" fill="#fffdf7" stroke="#e3dccb"/>
+    <text x="18" y="34" class="serif h">Проверяющий</text><text x="18" y="58" class="sans s">/practice без входа,</text><text x="18" y="76" class="sans s">демо-кабинет учителя</text></g></g>
+
+  <g transform="translate(290 60)"><g class="box a2">
+    <rect width="250" height="320" rx="14" fill="#1f4a3a"/>
+    <text x="20" y="38" class="serif" font-size="20" fill="#f5efe0">Next.js 16</text>
+    <text x="20" y="60" class="sans" font-size="13" fill="#bcd0c5">App Router · React 19 · TS</text>
+    <rect x="20" y="80" width="210" height="64" rx="10" fill="#2b5e4b"/>
+    <text x="34" y="104" class="sans" font-size="13" fill="#f5efe0">Интерфейс</text><text x="34" y="126" class="mono" font-size="11.5" fill="#cfe0d6">Teacher · Student · ScaleLab</text>
+    <rect x="20" y="156" width="210" height="64" rx="10" fill="#2b5e4b"/>
+    <text x="34" y="180" class="sans" font-size="13" fill="#f5efe0">REST API</text><text x="34" y="202" class="mono" font-size="11.5" fill="#cfe0d6">app/api/[...path]/route.ts</text>
+    <rect x="20" y="232" width="210" height="64" rx="10" fill="#2b5e4b"/>
+    <text x="34" y="256" class="sans" font-size="13" fill="#f5efe0">Сессии и роли</text><text x="34" y="278" class="mono" font-size="11.5" fill="#cfe0d6">cookie · teacher / student</text></g></g>
+
+  <g transform="translate(620 60)"><g class="box a3">
+    <rect width="250" height="90" rx="14" fill="#fffdf7" stroke="#e3dccb"/>
+    <text x="18" y="32" class="serif h">Извлечение текста</text><text x="18" y="54" class="sans s">PDF (pdf.js), DOCX (mammoth), TXT</text><text x="18" y="74" class="mono m">lib/material.ts</text></g></g>
+  <g transform="translate(620 170)"><g class="box a4">
+    <rect width="250" height="100" rx="14" fill="#fffdf7" stroke="#e3dccb"/>
+    <text x="18" y="32" class="serif h">RAG-поиск</text><text x="18" y="54" class="sans s">SQLite FTS5 по выбранным</text><text x="18" y="72" class="sans s">страницам, ≤ 16 000 символов</text><text x="18" y="90" class="mono m">lib/rag.ts · кеш · лимит</text></g></g>
+  <g transform="translate(920 170)"><g class="box a5">
+    <rect width="250" height="100" rx="14" fill="#d9805a"/>
+    <text x="18" y="32" class="serif" font-size="18" fill="#fffaf2">LLM-провайдер</text><text x="18" y="54" class="sans" font-size="13" fill="#fff1e6">OpenAI-совместимый API</text><text x="18" y="72" class="sans" font-size="13" fill="#fff1e6">Gemini 2.5 Flash</text><text x="18" y="90" class="mono" font-size="11.5" fill="#ffe3d3">/chat/completions · JSON</text></g></g>
+  <g transform="translate(920 60)"><g class="box a5">
+    <rect width="250" height="90" rx="14" fill="none" stroke="#d9805a" stroke-dasharray="5 5"/>
+    <text x="18" y="32" class="sans" font-size="13" fill="#1c3028">В ИИ уходят только фрагменты</text><text x="18" y="52" class="sans" font-size="13" fill="#1c3028">материала и ответ без имени.</text><text x="18" y="72" class="sans" font-size="13" fill="#6b5a4c">Ключ хранится только на сервере.</text></g></g>
+
+  <g transform="translate(290 424)"><g class="box a4">
+    <rect width="250" height="110" rx="14" fill="#fffdf7" stroke="#c9d8cf"/>
+    <text x="18" y="32" class="serif h">SQLite</text><text x="18" y="54" class="sans s">node:sqlite, WAL: уроки, работы,</text><text x="18" y="72" class="sans s">оценки, расписание, ai_usage</text><text x="18" y="94" class="mono m">lib/server-core.ts · data/</text></g></g>
+  <g transform="translate(620 424)"><g class="box a5">
+    <rect width="300" height="110" rx="14" fill="#fffdf7" stroke="#c9d8cf"/>
+    <text x="18" y="32" class="serif h">Vercel Blob · Франкфурт</text><text x="18" y="54" class="sans s">приватный снимок базы и PDF,</text><text x="18" y="72" class="sans s">запись по ETag (ifMatch) без гонок</text><text x="18" y="94" class="mono m">lib/server-cloud.mjs</text></g></g>
+  <g transform="translate(950 424)"><g class="box a5">
+    <rect width="220" height="110" rx="14" fill="none" stroke="#c9d8cf" stroke-dasharray="5 5"/>
+    <text x="18" y="32" class="sans" font-size="13" fill="#1c3028">Локально: тот же код,</text><text x="18" y="52" class="sans" font-size="13" fill="#1c3028">база в папке data/,</text><text x="18" y="72" class="sans" font-size="13" fill="#1c3028">ноутбук в школьной сети.</text><text x="18" y="94" class="mono m">npm start · 0.0.0.0</text></g></g>
+</svg>
